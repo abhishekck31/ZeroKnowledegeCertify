@@ -1,4 +1,4 @@
-# WISK: Trustless background verification with DigiLocker + SNARK proofs secure, private & employer-ready
+# ZeroKnowledgeCertify: Trustless background verification with DigiLocker + SNARK proofs secure, private & employer-ready
 
 > _Rethinking document verification from the ground up with zero-knowledge cryptography_
 
@@ -27,7 +27,7 @@ We wanted to rethink this from the ground up. What if verification didn't requir
 
 That's exactly what we built.
 
-### How WISK Works
+### How ZeroKnowledgeCertify Works
 
 Here's how it works: when an employer wants to verify a candidate, they don't call a middleman. Instead, they send a simple request by email. The candidate receives that request and uploads their Digilocker-issued certificate — a government-signed PDF. Everything happens locally, right in the browser. The raw document never leaves the user's device.
 
@@ -49,13 +49,13 @@ No private data is stored anywhere. The entire codebase is open source, so anyon
 
 ## Architecture Catalog
 
-WISK is architected as a multi-layered system that seamlessly integrates cryptographic primitives with modern web technologies. Each layer serves a specific purpose in the verification pipeline.
+ZeroKnowledgeCertify is architected as a multi-layered system that seamlessly integrates cryptographic primitives with modern web technologies. Each layer serves a specific purpose in the verification pipeline.
 
 ### 🏗️ System Architecture Overview
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    WISK Architecture                            │
+│                    ZeroKnowledgeCertify Architecture                            │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────┐  │
@@ -511,9 +511,9 @@ export const sendNameVerificationEmail = async (
   const verifyUrl = `${process.env.API_URL}/name/${id}`;
 
   const mailOptions = {
-    from: `"Wisk" <wisk.zk.dev@gmail.com>`,
+    from: `"ZeroKnowledgeCertify" <ZeroKnowledgeCertify.zk.dev@gmail.com>`,
     to,
-    subject: `Verify Name Request - Wisk`,
+    subject: `Verify Name Request - ZeroKnowledgeCertify`,
     html: `
       <div style="
         font-family: Arial, sans-serif;
@@ -915,7 +915,7 @@ const onVerifySnarkProof = async () => {
 
 #### Prerequisites
 
-Before setting up WISK, ensure you have:
+Before setting up ZeroKnowledgeCertify, ensure you have:
 
 - **[Rust](https://rustup.rs/)** (latest stable)
 - **[Node.js](https://nodejs.org/)** (v18 or later)
@@ -927,8 +927,8 @@ Before setting up WISK, ensure you have:
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/YadlaMani/wisk.git
-   cd wisk
+   git clone https://github.com/abhishekck31/ZeroKnowledegeCertify.git
+   cd ZeroKnowledgeCertify
    ```
 
 2. **Build PDF Utilities**
@@ -1060,8 +1060,8 @@ Create `.env.local` in the frontend directory:
 
 ```bash
 # Database Configuration
-MONGODB_URI=mongodb://localhost:27017/wisk
-DATABASE_URL=mongodb://localhost:27017/wisk
+MONGODB_URI=mongodb://localhost:27017/ZeroKnowledgeCertify
+DATABASE_URL=mongodb://localhost:27017/ZeroKnowledgeCertify
 
 # Email Configuration (for verification emails)
 SMTP_HOST=smtp.gmail.com
@@ -1427,16 +1427,16 @@ export RATE_LIMIT_WINDOW=3600
 
 ### 💬 Community & Support
 
-- **[GitHub Issues](https://github.com/YadlaMani/wisk/issues)** - Bug reports and feature requests
-- **[Discussions](https://github.com/YadlaMani/wisk/discussions)** - Community discussions
-- **[Discord](https://discord.gg/wisk)** - Real-time chat and support
-- **[Twitter](https://twitter.com/wisk_zk)** - Updates and announcements
+- **[GitHub Issues](https://github.com/abhishekck31/ZeroKnowledegeCertify/issues)** - Bug reports and feature requests
+- **[Discussions](https://github.com/abhishekck31/ZeroKnowledegeCertify/discussions)** - Community discussions
+- **[Discord](https://discord.gg/ZeroKnowledgeCertify)** - Real-time chat and support
+- **[Twitter](https://twitter.com/ZeroKnowledgeCertify_zk)** - Updates and announcements
 
 ---
 
 ## Contributing
 
-We welcome contributions to WISK! Please see our [Contributing Guide](CONTRIBUTING.md) for details on:
+We welcome contributions to ZeroKnowledgeCertify! Please see our [Contributing Guide](CONTRIBUTING.md) for details on:
 
 - Code of Conduct
 - Development workflow
@@ -1458,4 +1458,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-_Built with ❤️ by the WISK team. Transforming document verification through zero-knowledge cryptography._
+_Built with ❤️ by the ZeroKnowledgeCertify team. Transforming document verification through zero-knowledge cryptography._
